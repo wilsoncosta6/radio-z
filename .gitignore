@@ -1,0 +1,23 @@
+# Assinatura e segredos, nunca versionar
+*.keystore
+*.jks
+*.p12
+keystore.properties
+local.properties
+.env
+.env.*
+
+# Build e artefatos
+build/
+.gradle/
+*.apk
+*.aab
+*.idsig
+*.dex
+*.class
+
+# IDE e sistema
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
