@@ -25,9 +25,9 @@ Locutora de voz feminina suave, consciente do horário: ela não fala como madru
 
 - Hora certa em formatos variados, sempre no feminino, como manda a locução em português.
 - Tempo da cidade com cache de 45 minutos, via API pública gratuita.
-- Curiosidades de rock, história do rock e dos interesses do ouvinte.
+- Curiosidades de rock e dos interesses do ouvinte.
 - Companhia por período do dia, frases, aberturas, voltas e identificações da estação.
-- Horóscopo uma vez por dia.
+- Sem horóscopo pré-gravado nem "neste dia no rock" sorteado: quadro que afirma algo sobre hoje só entra com dado de hoje. Offline, a Lune troca por companhia e curiosidades.
 - Seis fundos musicais no clima de rádio de rock clássico, sorteados sem repetir em sequência.
 
 ### Anti-repetição

@@ -327,20 +327,11 @@ public class RadioService extends Service {
                     clips.add(companhiaClip());
                 }
                 break;
-            case "horoscopo":
-                clips.add("voice/horoscopo-intro-capricornio.mp3");
-                clips.add(pickClip("horoscopo-completo", 7));
-                getSharedPreferences(PREFS, MODE_PRIVATE).edit()
-                        .putString("horoscopoDia", todayKey()).apply();
-                break;
             case "curiosidade":
                 clips.add(pickClip("curio-geral", 80));
                 break;
             case "curiosidade-rock":
                 clips.add(pickClip("curio-rock", 60));
-                break;
-            case "rock-dia":
-                clips.add(pickClip("rock-dia", 40));
                 break;
             case "frase":
                 clips.add(fraseClip());
@@ -449,10 +440,10 @@ public class RadioService extends Service {
                     "hora", "companhia", "curiosidade", "frase",
                     "companhia", "tempo", "curiosidade-rock", "id",
                     "hora", "companhia", "frase", "curiosidade",
-                    "rock-dia", "companhia", "curiosidade-rock", "tempo"));
-            String horoDia = getSharedPreferences(PREFS, MODE_PRIVATE)
-                    .getString("horoscopoDia", "");
-            if (!todayKey().equals(horoDia)) bag.add("horoscopo");
+                    "curiosidade", "companhia", "curiosidade-rock", "tempo"));
+            // Fase 0 do híbrido (offline honesto): horóscopo pré-gravado e
+            // "neste dia no rock" sorteado saíram da grade. Quadro que afirma
+            // algo sobre hoje só volta com pacote online do dia (fase 1).
             Collections.shuffle(bag, random);
         }
         String s = bag.remove(0);
@@ -462,11 +453,6 @@ public class RadioService extends Service {
         }
         lastSegment = s;
         return s;
-    }
-
-    private String todayKey() {
-        Calendar c = Calendar.getInstance();
-        return c.get(Calendar.YEAR) + "-" + c.get(Calendar.DAY_OF_YEAR);
     }
 
     /** Hora falada variando formato, sempre no feminino. */
