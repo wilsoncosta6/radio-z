@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo-radio-z.png" alt="Logo da Rádio Z 98.6 FM" width="220">
+</p>
+
 # Rádio Z 98.6 FM: Frequência Verde
 
 Uma semi-rádio personalizada para Android. Você ouve só as músicas que gosta, na sua playlist do Spotify, e entre os blocos entra a **Lune**, a locutora da estação, com hora, tempo, curiosidades e companhia, como numa rádio de verdade. Sem anúncios, sem música que você não escolheu e sem custo por uso.

@@ -25,8 +25,8 @@ echo "== recursos =="
   --manifest "$APP/AndroidManifest.xml" \
   --min-sdk-version 26 \
   --target-sdk-version 34 \
-  --version-code 4 \
-  --version-name 1.03 \
+  --version-code 5 \
+  --version-name 1.04 \
   --java "$BUILD/gen" \
   -A "$APP/assets" \
   "$BUILD/res.zip"
